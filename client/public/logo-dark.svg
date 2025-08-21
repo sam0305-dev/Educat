@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .white{fill:#ffffff}
+    </style>
+  </defs>
+  <g transform="translate(0,15)">
+    <polygon class="white" points="256,96 96,184 256,272 416,184"/>
+    <rect class="white" x="368" y="176" width="32" height="120"/>
+    <path class="white" d="M160 208v56l16 9c24-24 48-32 80-32s56 8 80 32l16-9v-56l-96 56z"/>
+    <circle cx="256" cy="344" r="84" fill="none" stroke="#ffffff" stroke-width="12"/>
+    <polygon class="white" points="236,304 300,344 236,384"/>
+  </g>
+</svg>
+
+
