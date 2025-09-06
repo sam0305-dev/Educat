@@ -50,6 +50,7 @@ MONGO_URI=mongodb://127.0.0.1:27017/educat
 JWT_SECRET=dev_secret_change_me
 CLIENT_URL=http://localhost:5173
 PORT=5000
+YOUTUBE_API_KEY="API KEY"
 ```
 
 4. Run in development
